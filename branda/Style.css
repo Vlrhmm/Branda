@@ -1,0 +1,84 @@
+body{
+    margin: 0;
+    padding: 0;
+
+}
+*{
+    text-decoration: none;
+}
+
+h1{
+    font-style: italic;
+    color: palevioletred;
+}
+.navbar{
+    background-color: rgb(216, 184, 226);
+    color: rgb(26, 4, 21);
+    width: 100%;
+    padding: 35px 0;
+    display: flex;
+    height: 40px;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+
+.navbar ul li{
+    list-style: none;
+    display: inline-block;
+    padding-right: 10px;
+   
+}
+
+.logo a{
+    font-size: 30px;
+    padding-top: 20px;
+    padding-left: 15px;
+    color: rgb(26, 4, 21);
+}
+button{
+    width: 70px;
+    height: auto;
+    background-color: rgb(26, 4, 21);
+    margin-right: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid;
+    position: relative;
+    overflow: hidden;
+}
+span{
+    background-color: gold;
+    color:  rgb(26, 4, 21) ;
+    height: 100%;
+    border-radius: 5px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 1;
+    transition: 0.5s;
+}
+button:hover span{
+    width: 100%;
+}
+button:hover{
+    border: none;
+}
+
+button a{
+    color: rgb(216, 184, 226);
+}
+
+.flex {
+    display: flex;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.spacer {
+    width: 10px;
+}
