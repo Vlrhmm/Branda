@@ -139,7 +139,7 @@ h2{
 .products { 
     width: 240px;
     height: 60vh;
-    background-color: rgb(26, 4, 21);
+    background-color: rgb(54, 6, 8);
     border-radius: 20px;
     margin: 20px;
 }
@@ -175,9 +175,20 @@ color: rgb(54, 6, 8);
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding-left: 20px;
-    padding-right: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    
+}
+.footer li{
+    list-style: none;
+}
+h3{
+    font-weight: bolder;
+    font-size: 25px;
+}
+.footer-about a{
     text-decoration: none;
+    color:  rgb(250, 186, 218);
 }
 
 @media (max-width: 768px) {
