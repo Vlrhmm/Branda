@@ -2,10 +2,16 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    }
+.body{
+    background-color: rgb(236, 202, 202);
+}
+.design-body{
+    background-color:  rgb(236, 202, 202);
 }
 
 nav {
-    background-color: white;
+    background-color: rgb(54, 6, 8);
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     padding: 1rem;
     position: fixed;
@@ -26,13 +32,18 @@ nav {
     align-items: center;
     gap: 0.5rem;
     text-decoration: none;
-    color: #333;
+    color: rgb(250, 186, 218);
 }
 
 .logo-circle {
     width: 32px;
     height: 32px;
-    background-color: #2563eb;
+    background-color: rgb(26, 4, 21);
+    border-radius: 50%;
+}
+.logo-circle img{
+    width: 30px;
+    height: 32px;
     border-radius: 50%;
 }
 
@@ -49,14 +60,19 @@ nav {
 
 .nav-links a {
     text-decoration: none;
-    color: #4b5563;
+    color: rgb(250, 186, 218);
     font-size: 0.875rem;
     font-weight: 500;
     transition: color 0.3s ease;
 }
 
 .nav-links a:hover {
-    color: #2563eb;
+    color: #811a9b;
+    font-size: large;
+}
+
+.nav-spacer {
+    padding-top: 65px;
 }
 
 .menu-toggle {
@@ -72,6 +88,98 @@ nav {
     height: 24px;
 }
 
+video{
+    width: auto;
+    height: 80vh;
+}
+.index-vid video{
+    width: 500px;
+    height: 70vh;
+    border-radius: 20px;
+    margin: 20px;
+    margin-bottom: 5px;
+    justify-content: space-between;
+    align-items: center;
+}
+.index{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.index p{
+    color:   rgb(54, 6, 8);
+    font-size: 25px;
+}
+h1{
+    display:flex;
+    font-size: 50px;
+    align-items: center;
+    justify-content: center;
+}
+h2{
+    display:flex;
+    font-size: 30px;
+    align-items: center;
+    justify-content: center;
+    color: rgb(54, 6, 8);
+    margin-top: 30px;
+}
+.grid{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.grid-1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 100px;
+}
+
+.products { 
+    width: 240px;
+    height: 60vh;
+    background-color: rgb(26, 4, 21);
+    border-radius: 20px;
+    margin: 20px;
+}
+.products img{
+    width: 200px;
+    height: 50vh;
+    border-radius: 20px;
+    margin: 20px;
+    margin-bottom: 5px;
+}
+.cart{
+    width: 100px;
+    height: 4vh;
+    border-radius: 6px;
+    background-color:rgb(238, 187, 221) ;
+    color: rgb(54, 6, 8);
+    margin-left: 60px;
+    margin-bottom: 5px;
+}
+.cart a{
+text-decoration: none;
+color: rgb(54, 6, 8);
+}
+.cart:hover{
+    width: 105px;
+    height: 5vh;
+    font-size: larger;
+}
+.footer{
+    background-color:rgb(54, 6, 8) ;
+    color:  rgb(250, 186, 218);
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-decoration: none;
+}
+
 @media (max-width: 768px) {
     .menu-toggle {
         display: block;
@@ -83,7 +191,7 @@ nav {
         position: absolute;
         top: 100%;
         left: 0;
-        background-color: white;
+        background-color:  rgb(214, 168, 168);
         padding: 1rem;
         box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
         flex-direction: column;
@@ -98,4 +206,8 @@ nav {
         display: block;
         padding: 0.5rem 0;
     }
+    
+}
+#banner-vid {
+    width: 100%;
 }
