@@ -93,19 +93,17 @@ video{
     height: 80vh;
 }
 .index-vid video{
-    width: 500px;
-    height: 70vh;
     border-radius: 20px;
-    margin: 20px;
-    margin-bottom: 5px;
-    justify-content: space-between;
-    align-items: center;
+        /* margin: 20px;
+        margin-bottom: 5px; */
+    /* justify-content: space-between;
+    align-items: center; */
 }
-.index{
+/* .index{
     display: flex;
     justify-content: center;
     align-items: center;
-}
+} */
 .index p{
     color:   rgb(54, 6, 8);
     font-size: 25px;
@@ -129,11 +127,12 @@ h2{
     flex-wrap: wrap;
     justify-content: space-between;
 }
-.grid-1{
+.flex{
     display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    margin: 100px;
+}
+
+.justify-center {
+    justify-content: center;
 }
 
 .products { 
@@ -224,3 +223,43 @@ h3{
 #banner-vid {
     width: 100%;
 }
+
+.header-text {
+    text-align: center;
+    padding: 25px 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-color-primary {
+    color: rgb(54, 6, 8);
+}
+
+.font-medium {
+    font-size: 25px;
+}
+
+.p-1 {
+    padding: 5px;
+}
+
+.p-2 {
+    padding: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
