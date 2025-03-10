@@ -23,4 +23,9 @@
   .checkout-button {
     font-size: 1.2em;
   }
+
+  #banner-vid {
+    display: block;
+    height: auto;
+  }
 }
