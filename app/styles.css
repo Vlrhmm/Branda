@@ -170,8 +170,9 @@ h3 {
 .header-text {
   text-align: center;
   padding: 25px 10px;
+  color: rgb(54, 6, 8);
 }
-.banner {
+/* .banner {
   background-color: rgb(226, 224, 224);
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   padding: 1rem;
@@ -193,7 +194,7 @@ h3 {
   gap: 0.5rem;
   text-decoration: none;
   color: rgb(54, 6, 8);
-}
+} */
 
 .logo-circle {
   width: 32px;
@@ -226,6 +227,8 @@ h3 {
 .p-2 {
   padding: 15px;
 }
+
+
 
 /* @media (max-width: 425px) {
   

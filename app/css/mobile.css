@@ -63,6 +63,13 @@
     .display {
       width: 50%;
     }
+    h3{
+      font-size: 20px;
+    }
+    .footer{
+      height: auto;
+      
+    }
   
     .footer-about li a {
       text-decoration: none;
@@ -103,4 +110,5 @@
     .image img{
       width: 100%;
     }
+    
   }
