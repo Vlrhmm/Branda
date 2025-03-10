@@ -1,0 +1,26 @@
+@media (min-width: 769px) {
+  .display {
+    width: 25%;
+  }
+
+  .cart-item {
+    gap: 20px;
+  }
+
+  .item-image {
+    width: 100px;
+    height: 100px;
+  }
+
+  .item-name {
+    font-size: 1.2em;
+  }
+
+  .item-price {
+    font-size: 1.1em;
+  }
+
+  .checkout-button {
+    font-size: 1.2em;
+  }
+}

@@ -1,12 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daviel - cart</title>
-    <link rel="stylesheet" href="./styles.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daviel - Cart</title>
+    <link rel="stylesheet" href="./css/app.css" />
+    <style>
+      /* General Styles */
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+      }
+
+      
+
+      /* Responsive Breakpoints */
+
+      /* Mobile (up to 600px) */
+      @media (max-width: 600px) {
+        
+      }
+
+      /* Tablet (601px - 900px) */
+      @media (min-width: 601px) and (max-width: 900px) {
+        
+      }
+
+      /* Laptop (901px and above) */
+      @media (min-width: 901px) {
+        
+      }
+    </style>
+  </head>
+  <body>
     <nav>
         <div class="nav-container">
             <a href="#" class="logo">
@@ -23,94 +51,153 @@
             </button>
 
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="Design.html">Products</a></li>
-                <li><a href="Cart.html">Cart</a></li>
-                <li><a href="#">Sign Up</a></li>
-            </ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./Design.html">Products</a></li>
+                <li><a href="./Cart.html">Cart</a></li>
+                <li><a href="./auth.html">Log In</a></li>
+              </ul>
         </div>
     </nav>
-    <div class="banner">
-        <div class="profile-container">
-            <a href="#" class="profile">
-                <div class="logo-circle">
-                    <img  src="./asserts/profile.png">
-                </div>
-                <span class="logo-text">John Doe</span>
-            </a>
-
-            <button class="menu-toggle" aria-label="Toggle menu">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="pink">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
-                </svg>
-            </button>
-
-            <ul class="nav-links">
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Products</a></li>
-                <li><a href="#">Cart</a></li>
-                <li><a href="#">Log Out</a></li>
-            </ul>
-        </div>
-    </div>
     <div class="nav-spacer"></div>
+    <div class="cart-container">
+      <h1>Your Cart</h1>
+      <div class="cart-items">
+        <!-- Cart Item 1 -->
+        <div class="cart-item">
+          <img src="./asserts/wine 1.jpeg" alt="Wine Bottle 1" class="item-image" />
+          <div class="item-details">
+            <h2 class="item-name">Red Wine - Cabernet Sauvignon</h2>
+            <p class="item-price">$25.00</p>
+            <div class="item-quantity">
+              <label for="quantity1">Quantity:</label>
+              <input
+                type="number"
+                id="quantity1"
+                name="quantity1"
+                value="1"
+                min="1"
+              />
+            </div>
+            <button class="remove-item">Remove</button>
+          </div>
+        </div>
 
-    <!-- content start here -->
-     
-    <h1> Cart </h1>
-<diV>
-    rghhgiwdjshf niolkcm jcm kc  okzdJD,NIUFSC C JDOFC XJNJin jnbInnc
-    ksdufhjkshjfjsui MDIUHDJIUH S nuj jjijijsapjiwo ishjaifjd0jnfwueeisjsp
-    jvisdhigucvjvjkvnvjks jsvjss vkjxin zajoiljfiusjzvixn xioislfhx
-    fkvnfjlviozvjksbfiusjnuivdjjish
-</diV>
-<div class="in-cart">
+        <!-- Cart Item 2 -->
+        <div class="cart-item">
+          <img src="./asserts/wine 2.jpeg" alt="Wine Bottle 2" class="item-image" />
+          <div class="item-details">
+            <h2 class="item-name">White Wine - Chardonnay</h2>
+            <p class="item-price">$20.00</p>
+            <div class="item-quantity">
+              <label for="quantity2">Quantity:</label>
+              <input
+                type="number"
+                id="quantity2"
+                name="quantity2"
+                value="2"
+                min="1"
+              />
+            </div>
+            <button class="remove-item">Remove</button>
+          </div>
+        </div>
+      </div>
 
-</div>
+      <div class="cart-summary">
+        <h2>Order Summary</h2>
+        <p>Subtotal: <span class="subtotal">$65.00</span></p>
+        <p>Shipping: <span class="shipping">$5.00</span></p>
+        <p>Total: <span class="total">$70.00</span></p>
+        <button class="checkout-button">Proceed to Checkout</button>
+      </div>
+    </div>
+    <footer>
+        <div class="footer" >
+            <div class="social-media">
+                <h3>Follow us on</h3>
+                <ul>
+                    <li>Instagram</li>
+                    <li>facebook</li>
+                    <li>Twitter</li>
+                    <li>Ticktok</li>
+                    <li>LinkedIn</li>
+                </ul>   
+            </div>
+            <div class="wine-source">
+                <h3>Sources</h3>
+                    <ul>
+                        <li>Vinaria din Vale</li>
+                        <li>Teliani Valley</li>
+                        <li>Meenage A Trois</li>
+                        <li>Meiomi</li>
+                        <li>Beaulieu Vineyard</li>
+                    </ul>  
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                    <ul>
+                        <li>whatsapp</li>
+                        <li>0300500021</li>
+                        <li>info@daviel.co.uk</li>
+                        <li>Suplier Enquiries</li>
+                        
+                    </ul>  
+            </div>
+            <div class="footer-about">
+                <h3> Us</h3>
+                    <ul>
+                        <li><a href="About.html">About Us</a></li>
+                        <li>Suplier Enquiries</li>
+                        
+                    </ul>  
+            </div>
     
-</body>
-<footer>
-    <div class="footer" >
-        <div class="social-media">
-            <h3>Follow us on</h3>
-            <ul>
-                <li>Instagram</li>
-                <li>facebook</li>
-                <li>Twitter</li>
-                <li>Ticktok</li>
-                <li>LinkedIn</li>
-            </ul>   
-        </div>
-        <div class="wine-source">
-            <h3>Sources</h3>
+         </div>
+    </footer>
+    <!-- <footer>
+        <div class="footer" >
+            <div class="social-media">
+                <h3>Follow us on</h3>
                 <ul>
-                    <li>Vinaria din Vale</li>
-                    <li>Teliani Valley</li>
-                    <li>Meenage A Trois</li>
-                    <li>Meiomi</li>
-                    <li>Beaulieu Vineyard</li>
-                </ul>  
-        </div>
-        <div class="footer-contact">
-            <h3>Contact Us</h3>
-                <ul>
-                    <li>whatsapp</li>
-                    <li>0300500021</li>
-                    <li>info@daviel.co.uk</li>
-                    <li>Suplier Enquiries</li>
-                    
-                </ul>  
-        </div>
-        <div class="footer-about">
-            <h3> Us</h3>
-                <ul>
-                    <li><a href="About.html">About Us</a></li>
-                    <li>Suplier Enquiries</li>
-                    
-                </ul>  
-        </div>
-
-     </div>
-
-</footer> 
+                    <li>Instagram</li>
+                    <li>facebook</li>
+                    <li>Twitter</li>
+                    <li>Ticktok</li>
+                    <li>LinkedIn</li>
+                </ul>   
+            </div>
+            <div class="wine-source">
+                <h3>Sources</h3>
+                    <ul>
+                        <li>Vinaria din Vale</li>
+                        <li>Teliani Valley</li>
+                        <li>Meenage A Trois</li>
+                        <li>Meiomi</li>
+                        <li>Beaulieu Vineyard</li>
+                    </ul>  
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                    <ul>
+                        <li>whatsapp</li>
+                        <li>0300500021</li>
+                        <li>info@daviel.co.uk</li>
+                        <li>Suplier Enquiries</li>
+                        
+                    </ul>  
+            </div>
+            <div class="footer-about">
+                <h3> Us</h3>
+                    <ul>
+                        <li><a href="About.html">About Us</a></li>
+                        <li>Suplier Enquiries</li>
+                        
+                    </ul>  
+            </div>
+    
+         </div>
+    
+    </footer>  -->
+    <script src="./script.js" ></script>
+  </body>
 </html>

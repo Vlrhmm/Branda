@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wine Shop - Sign Up & Login</title>
+    
+    <link rel="stylesheet" href="./css/app.css" />
+  </head>
+  <body>
+    <nav>
+        <div class="nav-container">
+          <a href="#" class="logo">
+            <div class="logo-circle">
+              <img src="./asserts/logo.png" />
+            </div>
+            <span class="logo-text">Daviel</span>
+          </a>
+  
+          <button class="menu-toggle" aria-label="Toggle menu">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="pink"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+  
+          <ul class="nav-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./Design.html">Products</a></li>
+            <li><a href="./Cart.html">Cart</a></li>
+            <li><a href="./auth.html">Log In</a></li>
+          </ul>
+        </div>
+      </nav>
+      <div class="nav-spacer"></div>
+    <div class="auth-container">
+      <!-- Sign Up Form -->
+      <div class="form-container signup-form">
+        <h2>Sign Up</h2>
+        <form id="signup-form">
+          <div class="form-group">
+            <label for="signup-name">Full Name</label>
+            <input type="text" id="signup-name" name="name" required />
+          </div>
+          <div class="form-group">
+            <label for="signup-email">Email</label>
+            <input type="email" id="signup-email" name="email" required />
+          </div>
+          <div class="form-group">
+            <label for="signup-password">Password</label>
+            <input
+              type="password"
+              id="signup-password"
+              name="password"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="signup-confirm-password">Confirm Password</label>
+            <input
+              type="password"
+              id="signup-confirm-password"
+              name="confirm-password"
+              required
+            />
+          </div>
+          <button type="submit" class="auth-button">Sign Up</button>
+        </form>
+        <p class="switch-form">
+          Already have an account? <a href="#" id="login-link">Login here</a>
+        </p>
+      </div>
+
+      <!-- Login Form -->
+      <div class="form-container login-form hidden">
+        <h2>Login</h2>
+        <form id="login-form">
+          <div class="form-group">
+            <label for="login-email">Email</label>
+            <input type="email" id="login-email" name="email" required />
+          </div>
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <input
+              type="password"
+              id="login-password"
+              name="password"
+              required
+            />
+          </div>
+          <button type="submit" class="auth-button">Login</button>
+        </form>
+        <p class="switch-form">
+          Don't have an account? <a href="#" id="signup-link">Sign up here</a>
+        </p>
+      </div>
+    </div>
+
+    <footer>
+        <div class="footer">
+          <div class="social-media">
+            <h3>Follow us on</h3>
+            <ul>
+              <li>Instagram</li>
+              <li>facebook</li>
+              <li>Twitter</li>
+              <li>Ticktok</li>
+              <li>LinkedIn</li>
+            </ul>
+          </div>
+          <div class="wine-source">
+            <h3>Sources</h3>
+            <ul>
+              <li>Vinaria din Vale</li>
+              <li>Teliani Valley</li>
+              <li>Meenage A Trois</li>
+              <li>Meiomi</li>
+              <li>Beaulieu Vineyard</li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <ul>
+              <li>whatsapp</li>
+              <li>0300500021</li>
+              <li>info@daviel.co.uk</li>
+              <li>Suplier Enquiries</li>
+            </ul>
+          </div>
+          <div class="footer-about">
+            <h3>Us</h3>
+            <ul>
+              <li><a href="About.html">About Us</a></li>
+              <li>Suplier Enquiries</li>
+            </ul>
+          </div>
+        </div>
+      </footer>
+
+    <script src="./script.js" ></script>
+  </body>
+</html>

@@ -1,124 +1,151 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Daviel - Home</title>
-    <link rel="stylesheet" href="./styles.css">
-</head>
-<body class="body">
-     <nav>
-        <div class="nav-container">
-            <a href="#" class="logo">
-                <div class="logo-circle">
-                    <img  src="./asserts/logo.png">
-                </div>
-                <span class="logo-text">Daviel</span>
-            </a>
+    <link rel="stylesheet" href="./css/app.css" />
+  </head>
+  <body class="body">
+    <nav>
+      <div class="nav-container">
+        <a href="#" class="logo">
+          <div class="logo-circle">
+            <img src="./asserts/logo.png" />
+          </div>
+          <span class="logo-text">Daviel</span>
+        </a>
 
-            <button class="menu-toggle" aria-label="Toggle menu">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="pink">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
-                </svg>
-            </button>
+        <button class="menu-toggle" aria-label="Toggle menu">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="pink"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
 
-            <ul class="nav-links">
-                <li><a href="#">Home</a></li>
-                <li><a href="Design.html">Products</a></li>
-                <li><a href="Cart.html">Cart</a></li>
-                <li><a href="#">Sign Up</a></li>
-            </ul>
-        </div>
+        <ul class="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./Design.html">Products</a></li>
+          <li><a href="./Cart.html">Cart</a></li>
+          <li><a href="./auth.html">Log In</a></li>
+        </ul>
+      </div>
     </nav>
     <div class="nav-spacer"></div>
 
-    
-    <video class="hidden" autoplay loop muted onloadstart="this.playbackRate = 0.5" id="banner-vid">
-        <source src="./asserts/video 2.mp4" type="video/mp4">
-        Your browser does not support the video tag.
+    <video
+      class="hidden"
+      autoplay
+      loop
+      muted
+      onloadstart="this.playbackRate = 0.5"
+      id="banner-vid"
+    >
+      <source src="./asserts/video 2.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
     </video>
-    
-    <h2 class="header-text" >Browse through our products to see the wide range of exeptional wines</h2>
-    
-    
-    <div >
-        <div class="index-vid flex justify-center">
-            <video autoplay loop muted onloadstart="this.playbackRate = 0.5" id="in-vid">
-                <source src="./asserts/fillGlass.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-        </div>
-        
-        <div class="text-center text-color-primary font-medium p-2"><p>Indulge in the rich flavors of the finest wines,
-             delivered right to your door. 🍷 From bold reds to crisp whites, 
-             our curated selection brings you the best quality for every occasion. 
-            Sip, savor, and celebrate—because every pour tells a story. Shop now!"</p>
-        </div>
-        
-        
-        
-        
-        
-        <div class="index-vid flex justify-center">   
-            <video autoplay loop muted onloadstart="this.playbackRate = 0.5" id="in-vid">
-                <source src="./asserts/bottle.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>       
-        </div> 
-        <div class="text-center text-color-primary font-medium p-2"><p>Get ready to indulge in the bold, seductive 
-            flavors of Ménage à Trois wine—coming soon! 🍷 A perfect blend of richness and smoothness, 
-            this exquisite wine is crafted to elevate every sip. Stay tuned for its grand arrival 
-            and prepare to experience pleasure in every pour!"</p>
-        </div>
-         
+
+    <h2 class="header-text">
+      Browse through our products to see the wide range of exeptional wines
+    </h2>
+
+    <div>
+      <div class="index-vid flex justify-center">
+        <video
+          autoplay
+          loop
+          muted
+          onloadstart="this.playbackRate = 0.5"
+          id="in-vid"
+        >
+          <source src="./asserts/fillGlass.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="text-center text-color-primary font-medium p-2">
+        <p>
+          Indulge in the rich flavors of the finest wines, delivered right to
+          your door. 🍷 From bold reds to crisp whites, our curated selection
+          brings you the best quality for every occasion. Sip, savor, and
+          celebrate—because every pour tells a story. Shop now!"
+        </p>
+      </div>
+
+      <div class="index-vid flex justify-center">
+        <video
+          autoplay
+          loop
+          muted
+          onloadstart="this.playbackRate = 0.5"
+          id="in-vid"
+        >
+          <source src="./asserts/bottle.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <div class="text-center text-color-primary font-medium p-2">
+        <p>
+          Get ready to indulge in the bold, seductive flavors of Ménage à Trois
+          wine—coming soon! 🍷 A perfect blend of richness and smoothness, this
+          exquisite wine is crafted to elevate every sip. Stay tuned for its
+          grand arrival and prepare to experience pleasure in every pour!"
+        </p>
+      </div>
     </div>
-        
-    
-    <footer>
-        <div class="footer" >
-            <div class="social-media">
-                <h3>Follow us on</h3>
-                <ul>
-                    <li>Instagram</li>
-                    <li>facebook</li>
-                    <li>Twitter</li>
-                    <li>Ticktok</li>
-                    <li>LinkedIn</li>
-                </ul>   
-            </div>
-            <div class="wine-source">
-                <h3>Sources</h3>
-                    <ul>
-                        <li>Vinaria din Vale</li>
-                        <li>Teliani Valley</li>
-                        <li>Meenage A Trois</li>
-                        <li>Meiomi</li>
-                        <li>Beaulieu Vineyard</li>
-                    </ul>  
-            </div>
-            <div class="footer-contact">
-                <h3>Contact Us</h3>
-                    <ul>
-                        <li>whatsapp</li>
-                        <li>0300500021</li>
-                        <li>info@daviel.co.uk</li>
-                        <li>Suplier Enquiries</li>
-                        
-                    </ul>  
-            </div>
-            <div class="footer-about">
-                <h3> Us</h3>
-                    <ul>
-                        <li><a href="About.html">About Us</a></li>
-                        <li>Suplier Enquiries</li>
-                        
-                    </ul>  
-            </div>
-    
-         </div>
-    
-    </footer> 
+
+    <!-- <footer>
+      <div class="footer">
+        <div class="social-media">
+          <div>
+            <h3>Follow us on</h3>
+            <ul>
+              <li>Instagram</li>
+              <li>facebook</li>
+              <li>Twitter</li>
+              <li>Ticktok</li>
+              <li>LinkedIn</li>
+            </ul>
+          </div>
+        </div>
+        <div class="wine-source">
+          <h3>Sources</h3>
+          <ul>
+            <li>Vinaria din Vale</li>
+            <li>Teliani Valley</li>
+            <li>Meenage A Trois</li>
+            <li>Meiomi</li>
+            <li>Beaulieu Vineyard</li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>Contact Us</h3>
+          <ul>
+            <li>whatsapp</li>
+            <li>0300500021</li>
+            <li>info@daviel.co.uk</li>
+            <li>Suplier Enquiries</li>
+          </ul>
+        </div>
+        <div class="footer-about">
+          <h3>Us</h3>
+          <ul>
+            <li><a href="About.html">About Us</a></li>
+            <li>Suplier Enquiries</li>
+          </ul>
+        </div>
+      </div>
+    </footer> -->
 
     <script src="./script.js"></script>
-</body>
+  </body>
 </html>
