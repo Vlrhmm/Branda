@@ -90,8 +90,9 @@ nav {
 }
 
 video {
-  width: auto;
+  width: 90%;
   height: 80vh;
+  display: block;
 }
 .index-vid video {
   border-radius: 20px;
@@ -140,11 +141,10 @@ h2 {
   background-color: rgb(54, 6, 8);
   color: rgb(250, 186, 218);    
   width: auto;
-  height: 40vh;
-  display: grid;
-  /* display: flex;
+  
+  display: flex;
   align-items: center;
-  justify-content: space-between; */
+  justify-content: space-between;
   padding-left: 30px;
   padding-right: 30px;
 }
@@ -393,7 +393,7 @@ h3 {
   }
 
   .hidden {
-    display: none;
+    display: block;
   }
 
   .text-center {
@@ -546,5 +546,8 @@ h3 {
     width: 105px;
     height: 5vh;
     font-size: larger;
+  }
+  .hidden{
+    display: block;
   }
 }
